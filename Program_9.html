@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Web Page Demo</title>
+    <style>
+        /* -------------------
+           MOBILE-FIRST STYLES
+        ------------------- */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            font-size: 1rem;
+            /* base font size */
+        }
+
+        header {
+            background-color: #4682b4;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            display: flex;
+            flex-direction: column;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.75rem 1rem;
+            border-top: 1px solid #444;
+        }
+
+        nav a:hover {
+            background-color: #4682b4;
+        }
+
+        main {
+            display: flex;
+            flex-direction: column;
+            padding: 1rem;
+        }
+
+        article {
+            background-color: #f9f9f9;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border-radius: 0.5rem;
+            flex: 2;
+        }
+
+        aside {
+            background-color: #e0e0e0;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            background-color: #4682b4;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 1rem;
+        }
+
+        /* -------------------
+           TABLET & DESKTOP STYLES
+        ------------------- */
+        @media (min-width: 768px) {
+            nav {
+                flex-direction: row;
+                justify-content: center;
+            }
+
+            nav a {
+                border-top: none;
+                border-left: 1px solid #444;
+            }
+
+            nav a:first-child {
+                border-left: none;
+            }
+
+            main {
+                flex-direction: row;
+                gap: 1rem;
+            }
+
+            aside {
+                flex: 1;
+                margin-bottom: 0;
+            }
+
+            article {
+                flex: 2;
+            }
+        }
+
+        /* -------------------
+           LARGE SCREENS
+        ------------------- */
+        @media (min-width: 1200px) {
+            body {
+                font-size: 1.1rem;
+            }
+
+            main {
+                width: 90%;
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Responsive Web Page</h1>
+        <p>Mobile-first design with media queries</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Article -->
+        <article>
+            <h2>Welcome</h2>
+            <p>This is a responsive web page built with a mobile-first approach. On small screens, the layout stacks
+                vertically, while on larger screens, the sidebar appears alongside the main content.</p>
+            <p>Flexible units like <strong>%, em, rem</strong> are used for spacing, padding, and font sizes to make it
+                adaptable.</p>
+        </article>
+
+        <!-- Sidebar -->
+        <aside>
+            <h3>Sidebar</h3>
+            <ul>
+                <li>Latest News</li>
+                <li>Popular Articles</li>
+                <li>Subscribe to Newsletter</li>
+            </ul>
+        </aside>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Responsive Web Page Demo</p>
+    </footer>
+
+</body>
+
+</html>

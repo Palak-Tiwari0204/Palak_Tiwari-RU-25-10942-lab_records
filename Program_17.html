@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Event Listeners Demo</title>
+    <style>
+        #clickBox {
+            width: 200px;
+            height: 100px;
+            background-color: lightblue;
+            text-align: center;
+            line-height: 100px;
+            margin-bottom: 20px;
+            border: 2px solid #333;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Event Listeners Demo</h2>
+
+    <div id="clickBox">Click Me!</div>
+    <button id="removeClick">Remove Click Event</button>
+    <p id="output"></p>
+
+    <input type="text" id="keyboardInput" placeholder="Type something..." />
+
+    <script>
+        const clickBox = document.getElementById("clickBox");
+        const output = document.getElementById("output");
+        const keyboardInput = document.getElementById("keyboardInput");
+        const removeBtn = document.getElementById("removeClick");
+
+        // Mouse click event listener
+        function handleClick() {
+            output.textContent = "You clicked the box!";
+            clickBox.style.backgroundColor = "lightgreen";
+        }
+
+        clickBox.addEventListener("click", handleClick);
+
+        // Remove click event listener
+        removeBtn.addEventListener("click", function () {
+            clickBox.removeEventListener("click", handleClick);
+            output.textContent = "Click event removed!";
+            clickBox.style.backgroundColor = "lightblue";
+        });
+
+        // Keyboard event listener
+        keyboardInput.addEventListener("keydown", function (event) {
+            output.textContent = `You pressed: ${event.key}`;
+        });
+
+        keyboardInput.addEventListener("keyup", function (event) {
+            output.textContent += " (released)";
+        });
+    </script>
+
+</body>
+
+</html>

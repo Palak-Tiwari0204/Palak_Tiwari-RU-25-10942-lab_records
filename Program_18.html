@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Element Manipulation</title>
+    <style>
+        .item {
+            padding: 5px;
+            margin: 3px 0;
+            border: 1px solid #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>DOM Element Manipulation</h2>
+
+    <input type="text" id="newItemText" placeholder="Enter item text">
+    <button onclick="addItem()">Add Item</button>
+    <button onclick="removeLastItem()">Remove Last Item</button>
+    <button onclick="modifyFirstItem()">Modify First Item</button>
+
+    <ul id="itemList">
+        <li class="item">Item 1</li>
+        <li class="item">Item 2</li>
+    </ul>
+
+    <script>
+        const itemList = document.getElementById("itemList");
+
+        // Function to add a new list item
+        function addItem() {
+            const text = document.getElementById("newItemText").value;
+            if (text === "") {
+                alert("Please enter some text!");
+                return;
+            }
+
+            const newItem = document.createElement("li"); // Create new li element
+            newItem.className = "item";
+            newItem.textContent = text; // Set its text
+
+            itemList.appendChild(newItem); // Append as child to ul
+            document.getElementById("newItemText").value = ""; // Clear input
+        }
+
+        // Function to remove the last list item
+        function removeLastItem() {
+            if (itemList.lastElementChild) {
+                itemList.removeChild(itemList.lastElementChild);
+            } else {
+                alert("No items to remove!");
+            }
+        }
+
+        // Function to modify the first list item
+        function modifyFirstItem() {
+            if (itemList.firstElementChild) {
+                itemList.firstElementChild.textContent = "Modified Item";
+                itemList.firstElementChild.style.color = "red";
+                itemList.firstElementChild.style.fontWeight = "bold";
+            } else {
+                alert("No items to modify!");
+            }
+        }
+    </script>
+
+</body>
+
+</html>

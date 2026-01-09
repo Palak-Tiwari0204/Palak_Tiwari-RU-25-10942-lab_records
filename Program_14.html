@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Form Validation</title>
+</head>
+
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form onsubmit="return validateForm()">
+
+        <label>
+            Name:
+            <input type="text" id="name" oninput="checkName()">
+        </label>
+        <br><br>
+
+        <label>
+            Email:
+            <input type="text" id="email" oninput="checkEmail()">
+        </label>
+        <br><br>
+
+        <label>
+            Password:
+            <input type="password" id="password" oninput="checkPassword()">
+        </label>
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <script>
+        function checkName() {
+            let name = document.getElementById("name").value;
+            if (name.length < 3) {
+                alert("Name must be at least 3 characters long");
+            }
+        }
+
+        function checkEmail() {
+            let email = document.getElementById("email").value;
+            if (!email.includes("@")) {
+                alert("Please enter a valid email address");
+            }
+        }
+
+        function checkPassword() {
+            let password = document.getElementById("password").value;
+            if (password.length < 6) {
+                alert("Password must be at least 6 characters long");
+            }
+        }
+
+        function validateForm() {
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+            let password = document.getElementById("password").value;
+
+            if (name === "" || email === "" || password === "") {
+                alert("All fields are required");
+                return false; // stop form submission
+            }
+
+            if (!email.includes("@")) {
+                alert("Invalid email format");
+                return false;
+            }
+
+            if (password.length < 6) {
+                alert("Password must contain at least 6 characters");
+                return false;
+            }
+
+            alert("Form submitted successfully!");
+            return true; // allow form submission
+        }
+    </script>
+
+</body>
+
+</html>

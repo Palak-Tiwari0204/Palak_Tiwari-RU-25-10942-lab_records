@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Manipulation Demo</title>
+</head>
+
+<body>
+
+    <h2 id="title">Original Heading</h2>
+
+    <p class="message">This is the original paragraph text.</p>
+
+    <button onclick="changeContent()">Change Content</button>
+
+    <script>
+        function changeContent() {
+
+            // Using getElementById()
+            let heading = document.getElementById("title");
+            heading.innerHTML = "Heading Changed Using getElementById()";
+
+            // Using querySelector()
+            let paragraph = document.querySelector(".message");
+            paragraph.innerHTML = "Paragraph updated using querySelector()";
+
+            // Creating new content using innerHTML
+            document.body.innerHTML += "<p><b>New paragraph added using innerHTML</b></p>";
+        }
+    </script>
+
+</body>
+
+</html>

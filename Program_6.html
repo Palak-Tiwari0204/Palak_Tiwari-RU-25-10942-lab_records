@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Demo: Inline, Internal, External</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Internal CSS -->
+    <style>
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 20px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        footer {
+            background-color: #4682b4;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header with External CSS -->
+    <header>
+        <h1>CSS Styling Demo</h1>
+        <nav>
+            <a href="#inline">Inline</a>
+            <a href="#internal">Internal</a>
+            <a href="#external">External</a>
+        </nav>
+    </header>
+
+    <!-- Section demonstrating Inline CSS -->
+    <section id="inline">
+        <h2>Inline CSS Example</h2>
+        <p style="color: red; font-weight: bold;">This paragraph is styled using <strong>inline CSS</strong>.</p>
+        <p style="background-color: yellow; padding: 10px;">Inline CSS can be applied directly to HTML elements.</p>
+    </section>
+
+    <!-- Section demonstrating Internal CSS -->
+    <section id="internal">
+        <h2>Internal CSS Example</h2>
+        <p>The styling for this section comes from <strong>internal CSS</strong> defined in the &lt;style&gt; tag in the
+            head.</p>
+        <ul>
+            <li style="color: green;">Internal CSS can style multiple elements using selectors</li>
+            <li style="font-style: italic;">Flexible but limited to this HTML file</li>
+        </ul>
+    </section>
+
+    <!-- Section demonstrating External CSS -->
+    <section id="external">
+        <h2>External CSS Example</h2>
+        <p>The overall layout, header, and body styling are applied via <strong>external CSS</strong> (linked file).</p>
+        <p>External CSS is ideal for styling multiple pages consistently.</p>
+    </section>
+
+    <footer>
+        <p>© 2026 CSS Demo Page</p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Functions and Scope Demo</title>
+</head>
+
+<body>
+
+    <h2>User-Defined Functions & Variable Scope</h2>
+
+    <button onclick="runDemo()">Run Demo</button>
+
+    <pre id="output"></pre>
+
+    <script>
+        // -----------------------------
+        // User-defined function
+        // -----------------------------
+        function addNumbers(a, b) {
+            return a + b;
+        }
+
+        // Another user-defined function
+        function greet(name) {
+            return "Hello, " + name;
+        }
+
+        // -----------------------------
+        // Scope demonstration
+        // -----------------------------
+        function scopeDemo() {
+            var x = 10;     // function-scoped
+            let y = 20;     // block-scoped
+            const z = 30;   // block-scoped, constant
+
+            if (true) {
+                var x = 100;    // same variable (var is function-scoped)
+                let y = 200;    // new variable (block-scoped)
+                const z = 300;  // new constant (block-scoped)
+
+                output += "Inside block:\n";
+                output += "var x = " + x + "\n";
+                output += "let y = " + y + "\n";
+                output += "const z = " + z + "\n\n";
+            }
+
+            output += "Outside block (inside function):\n";
+            output += "var x = " + x + "\n";
+            output += "let y = " + y + "\n";
+            output += "const z = " + z + "\n\n";
+        }
+
+        // -----------------------------
+        // Invoking functions
+        // -----------------------------
+        function runDemo() {
+            output = "";
+
+            output += "Function Calls:\n";
+            output += "addNumbers(5, 3) = " + addNumbers(5, 3) + "\n";
+            output += greet("Student") + "\n\n";
+
+            scopeDemo();
+
+            document.getElementById("output").textContent = output;
+        }
+    </script>
+
+</body>
+
+</html>

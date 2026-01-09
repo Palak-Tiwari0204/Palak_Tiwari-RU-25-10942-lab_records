@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Show / Hide & Toggle Class Demo</title>
+
+    <style>
+        .box {
+            width: 300px;
+            padding: 15px;
+            margin-top: 15px;
+            border: 2px solid black;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .highlight {
+            background-color: yellow;
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Show / Hide Elements & Toggle CSS Classes</h2>
+
+    <button onclick="showBox()">Show</button>
+    <button onclick="hideBox()">Hide</button>
+    <button onclick="toggleBox()">Toggle</button>
+    <button onclick="toggleHighlight()">Toggle Highlight</button>
+
+    <div id="myBox" class="box">
+        This box can be shown, hidden, and styled dynamically.
+    </div>
+
+    <script>
+        function showBox() {
+            document.getElementById("myBox").style.display = "block";
+        }
+
+        function hideBox() {
+            document.getElementById("myBox").style.display = "none";
+        }
+
+        function toggleBox() {
+            document.getElementById("myBox").classList.toggle("hidden");
+        }
+
+        function toggleHighlight() {
+            document.getElementById("myBox").classList.toggle("highlight");
+        }
+    </script>
+
+</body>
+
+</html>

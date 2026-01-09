@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Canvas Drawing Demo</title>
+    <style>
+        canvas {
+            border: 2px solid black;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Canvas Drawing Example</h2>
+
+    <canvas id="myCanvas" width="500" height="400"></canvas>
+
+    <script>
+        const canvas = document.getElementById("myCanvas");
+        const ctx = canvas.getContext("2d"); // 2D context for drawing
+
+        // Draw a filled rectangle
+        ctx.fillStyle = "lightblue";
+        ctx.fillRect(50, 50, 150, 100); // x, y, width, height
+
+        // Draw a rectangle border (stroke)
+        ctx.strokeStyle = "blue";
+        ctx.lineWidth = 3;
+        ctx.strokeRect(50, 50, 150, 100);
+
+        // Draw a filled circle
+        ctx.beginPath();
+        ctx.arc(300, 100, 50, 0, Math.PI * 2); // x, y, radius, startAngle, endAngle
+        ctx.fillStyle = "pink";
+        ctx.fill();
+        ctx.strokeStyle = "red";
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        // Draw a triangle
+        ctx.beginPath();
+        ctx.moveTo(200, 250); // starting point
+        ctx.lineTo(100, 350); // second point
+        ctx.lineTo(300, 350); // third point
+        ctx.closePath();       // close the path
+        ctx.fillStyle = "lightgreen";
+        ctx.fill();
+        ctx.strokeStyle = "green";
+        ctx.stroke();
+
+        // Draw a line
+        ctx.beginPath();
+        ctx.moveTo(50, 380);
+        ctx.lineTo(450, 380);
+        ctx.strokeStyle = "black";
+        ctx.lineWidth = 4;
+        ctx.stroke();
+
+        // Add text
+        ctx.font = "20px Arial";
+        ctx.fillStyle = "purple";
+        ctx.fillText("Canvas Drawing Demo", 150, 30);
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Div and Span Layout Demo</title>
+    <style>
+        /* Body styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f4f8;
+        }
+
+        /* Header styling */
+        .header {
+            background-color: #4682b4;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Navigation styling */
+        .nav {
+            background-color: #333;
+            display: flex;
+            justify-content: center;
+        }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            display: inline-block;
+        }
+
+        .nav a:hover {
+            background-color: #4682b4;
+        }
+
+        /* Main container */
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            /* make responsive */
+            padding: 20px;
+        }
+
+        /* Content area */
+        .content {
+            flex: 3;
+            padding: 20px;
+            background-color: #ffffff;
+            margin-right: 20px;
+            border-radius: 10px;
+        }
+
+        /* Sidebar area */
+        .sidebar {
+            flex: 1;
+            padding: 20px;
+            background-color: #e0e0e0;
+            border-radius: 10px;
+        }
+
+        /* Footer styling */
+        .footer {
+            background-color: #4682b4;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        /* Span styling for inline emphasis */
+        .highlight {
+            color: #ff4500;
+            font-weight: bold;
+        }
+
+        .italic {
+            font-style: italic;
+            color: #2e8b57;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>Div and Span Layout Demo</h1>
+        <p>Using <span class="highlight">div</span> for layout and <span class="italic">span</span> for inline styling
+        </p>
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Content Area -->
+        <div class="content">
+            <h2>Main Content</h2>
+            <p>This is the main content area. We are using <span class="highlight">div</span> elements for block-level
+                layout and <span class="italic">span</span> elements for inline emphasis.</p>
+            <p>CSS styling allows you to control <span class="highlight">colors, padding, margins, borders, and
+                    layout</span> for div and span elements.</p>
+        </div>
+
+        <!-- Sidebar Area -->
+        <div class="sidebar">
+            <h3>Sidebar</h3>
+            <ul>
+                <li><span class="highlight">News:</span> Latest updates</li>
+                <li><span class="italic">Tips:</span> Useful information</li>
+                <li><span class="highlight">Contact:</span> Reach us via email</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>© 2026 Div and Span Layout Demo</p>
+    </div>
+
+</body>
+
+</html>

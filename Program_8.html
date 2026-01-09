@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors Demo</title>
+    <style>
+        /* Universal Selector: Applies to all elements */
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Class Selector: applies to elements with class="highlight" */
+        .highlight {
+            background-color: #ffff99;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        /* ID Selector: applies to element with id="main-title" */
+        #main-title {
+            color: #4682b4;
+            text-align: center;
+        }
+
+        /* Descendant Selector: styles <p> inside <section> */
+        section p {
+            color: #333;
+            margin: 10px 0;
+            line-height: 1.5;
+        }
+
+        /* Group Selector: styles <h2> and <h3> together */
+        h2,
+        h3 {
+            color: #4682b4;
+        }
+
+        /* Additional styling for clarity */
+        section {
+            border: 2px solid #ccc;
+            padding: 15px;
+            margin: 20px;
+            border-radius: 10px;
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ID Selector -->
+    <h1 id="main-title">CSS Selectors Demonstration</h1>
+
+    <!-- Class Selector -->
+    <section class="highlight">
+        <h2>Class Selector Example</h2>
+        <p>This section uses a <strong>class selector</strong> to apply a yellow background and padding.</p>
+    </section>
+
+    <!-- Descendant Selector -->
+    <section>
+        <h2>Descendant Selector Example</h2>
+        <p>This paragraph is inside a &lt;section&gt; element, so it is styled by the <strong>descendant
+                selector</strong>.</p>
+        <p>Only paragraphs inside a section are affected; paragraphs elsewhere are not.</p>
+    </section>
+
+    <!-- Group Selector -->
+    <section>
+        <h2>Group Selector Example</h2>
+        <h3>Subheading 1</h3>
+        <h3>Subheading 2</h3>
+        <p>The <strong>group selector</strong> allows us to style multiple headings (h2 and h3) with the same color.</p>
+    </section>
+
+    <!-- Universal Selector -->
+    <section>
+        <h2>Universal Selector Example</h2>
+        <p>All elements on this page have the <strong>box-sizing: border-box</strong> property applied using the
+            universal selector <code>*</code>.</p>
+    </section>
+
+</body>
+
+</html>

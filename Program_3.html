@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Layout Demo</title>
+</head>
+
+<body>
+    <h1>HTML Table Layout Example</h1>
+
+    <table border="1" cellpadding="10" cellspacing="0">
+        <!-- Table Caption -->
+        <caption><strong>Weekly Schedule</strong></caption>
+
+        <!-- Table Header Row -->
+        <tr>
+            <th>Time</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+        </tr>
+
+        <!-- Table Rows with merged cells -->
+        <tr>
+            <td align="center">9:00 - 10:00</td>
+            <td rowspan="2" align="center" valign="middle">Math</td>
+            <td align="center">English</td>
+            <td align="center">Science</td>
+            <td colspan="2" align="center">Computer Lab</td>
+        </tr>
+
+        <tr>
+            <td align="center">10:00 - 11:00</td>
+            <td align="center">History</td>
+            <td align="center">Art</td>
+        </tr>
+
+        <tr>
+            <td align="center">11:00 - 12:00</td>
+            <td colspan="3" align="center">Physical Education</td>
+            <td align="center">Music</td>
+            <td align="center">Drama</td>
+        </tr>
+
+        <tr>
+            <td align="center">12:00 - 1:00</td>
+            <td colspan="5" align="center">Lunch Break</td>
+        </tr>
+
+        <tr>
+            <td align="center">1:00 - 2:00</td>
+            <td align="center">Math</td>
+            <td align="center">English</td>
+            <td align="center">Science</td>
+            <td align="center">History</td>
+            <td align="center">Art</td>
+        </tr>
+
+    </table>
+
+</body>
+
+</html>

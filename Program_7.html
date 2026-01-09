@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced CSS Demo</title>
+
+    <!-- Internal CSS -->
+    <style>
+        /* Body Styling with Background Image */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url('https://images.unsplash.com/photo-1601758123927-5a2d14de8ad0?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        /* Container to demonstrate Box Model */
+        .container {
+            width: 80%;
+            margin: 50px auto;
+            /* Margin example */
+            padding: 20px;
+            /* Padding example */
+            background-color: rgba(255, 255, 255, 0.9);
+            /* Semi-transparent background */
+            border: 5px solid #4682b4;
+            /* Border example */
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            /* Box shadow for depth */
+        }
+
+        /* Headings Styling */
+        h1,
+        h2 {
+            color: #4682b4;
+            text-align: center;
+        }
+
+        /* Paragraph Styling with Box Model demonstration */
+        p {
+            margin: 15px 0;
+            /* Margin outside element */
+            padding: 10px;
+            /* Padding inside element */
+            border: 2px dashed #ccc;
+            /* Border around paragraph */
+            background-color: #f9f9f9;
+        }
+
+        /* Button Styling */
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 10px 5px;
+            border: 2px solid #4682b4;
+            background-color: #fff;
+            color: #4682b4;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #4682b4;
+            color: white;
+        }
+
+        /* Footer Styling */
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            background-color: #4682b4;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Main Container -->
+    <div class="container">
+        <h1>Advanced CSS Styling Demo</h1>
+
+        <section>
+            <h2>Box Model Example</h2>
+            <p>This paragraph demonstrates the CSS box model: it has <strong>margin</strong> outside the border,
+                <strong>border</strong> surrounding the content, and <strong>padding</strong> inside the border.</p>
+        </section>
+
+        <section>
+            <h2>Background and Borders</h2>
+            <p>This container uses a semi-transparent background so the <em>page background image</em> is visible behind
+                it. Borders and border-radius add styling and structure to the box.</p>
+        </section>
+
+        <section>
+            <h2>Buttons Styled with CSS</h2>
+            <a href="#" class="btn">Click Me</a>
+            <a href="#" class="btn">Learn More</a>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2026 Advanced CSS Demo</p>
+    </footer>
+
+</body>
+
+</html>
